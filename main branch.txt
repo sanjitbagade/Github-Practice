@@ -1,1 +1,2 @@
-🪾 🌿 Main Branch
+Welcome to our application
+Developer 1 working on login feature
